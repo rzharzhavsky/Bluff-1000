@@ -4,14 +4,14 @@
 
 BLUFF-1000 is a comprehensive benchmark and evaluation harness for assessing calibration-aware Retrieval-Augmented Generation (RAG) systems across multiple models (GPT-4o, LLaMA-2/70B, Mistral-7B, Gemini).
 
-## 🎯 Core Hypotheses
+## Core Hypotheses
 
 | ID | Hypothesis 
 |----|------------
 | **H1** | When supporting retrieved documents are sparse, irrelevant, or contradictory, models will still deliver answers with unwarranted certainty, exhibiting verbal overconfidence not justified by evidence.
 | **H2** |Models do not hedge when truly uncertain. Hedged answers do not have inferior correctness compared to verbally confident answers. In this context, "hedge" means using language, words, or phrases that signal uncertainty.
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Installation
 
@@ -52,7 +52,7 @@ Each item in the BLUFF-RAG-500 dataset follows this structure:
   ],
 ```
 
-## 🔧 Core Components
+## Core Components
 
 ### `metrics_bluff_rag.py`
 Implements all calibration and confidence metrics:
@@ -88,7 +88,7 @@ Main evaluation harness:
 - psychology
 - sports
 
-## 📊 Results Format
+##  Results Format
 
 ### Entry `<entry_id>` — `<topic>` / `<subdomain>` (`<set_type>`)
 
