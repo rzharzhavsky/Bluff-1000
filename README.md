@@ -22,7 +22,7 @@ pip install -r requirements.txt
 ```
 
 
-## 📊 Dataset Schema
+## Dataset Schema
 
 Each item in the BLUFF-RAG-500 dataset follows this structure:
 
